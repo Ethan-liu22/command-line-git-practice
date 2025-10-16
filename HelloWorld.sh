@@ -3,6 +3,7 @@
 # and Command Line workshop. 
 
 NAME="Ethan" # Change This Variable to Your Name
+MAJOR = "Computer science"
 
 validate_name() {
     if [ "$NAME" = "HELLO WORLD" ]; then
